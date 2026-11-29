@@ -270,21 +270,21 @@ const MainSection = () => {
 
                     <tbody>
                     <tr>
-                        <td className="output-label" onClick={() => window.open("Formulas/Bond Price Calculation.pdf", "_blank") }>Current Bond Price:</td>
+                        <td className="output-label" onClick={() => window.open(`${import.meta.env.BASE_URL}/Formulas/Bond Price Calculation.pdf`, "_blank") }>Current Bond Price:</td>
                         <td className="bond-price-value">{bondPrice !== null ? bondPrice.toFixed(2) : ""}</td>
                     </tr>
                     </tbody>
 
                     <tbody>
                     <tr>
-                        <td className="output-label" onClick={() => window.open("/Formulas/Bond Duration Calculation.pdf", "_blank") }>Duration:</td>
+                        <td className="output-label" onClick={() => window.open(`${import.meta.env.BASE_URL}/Formulas/Bond Duration Calculation.pdf`, "_blank") }>Duration:</td>
                         <td className="bond-duration-value">{bondDuration !== null ? bondDuration.toFixed(2) : ""}</td>
                     </tr>
                     </tbody>
 
                     <tbody>
                     <tr>
-                        <td className="output-label"  onClick={() => window.open("/Formulas/Bond Convexity Calculation.pdf", "_blank") }>Convexity:</td>
+                        <td className="output-label"  onClick={() => window.open(`${import.meta.env.BASE_URL}/Formulas/Bond Convexity Calculation.pdf`, "_blank") }>Convexity:</td>
                         <td className="bond-convexity-value">{bondConvexity !== null ? bondConvexity.toFixed(2) : ""}</td>
                     </tr>
                     </tbody>
